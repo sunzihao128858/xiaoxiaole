@@ -1,0 +1,152 @@
+D .
+R 39B957DA texture.png
+D res
+R 8D54C436 ui.rar
+D res/config
+R 66B8ACF2 GameItem.json
+R 28F6BB66 LevelA.json
+R 9FDAD0D0 LevelB.json
+D res/effect
+R D9239ED9 firework.json
+R F7F105E9 firework.png
+R 848B0124 firework1.png
+R 715BFE49 star.json
+R 74FC3DDB star.png
+D res/font
+R E7DD5120 pink.fnt
+P 6765300C pink.png
+R 778A19E7 rb.fnt
+R 267A786F rb.png
+R 49B8CB80 wb.fnt
+R 310B52A1 wb.png
+R F32E06B3 yellow.fnt
+P D5690A48 yellow.png
+D res/particle
+R F69A552B star1.png
+P 9388A331 star2.png
+P 6B8E7AD4 star3.png
+P D6264D02 star4.png
+P 1DBFC45A star5.png
+D res/sound
+R 9EEC9B68 amazing.mp3
+R 05C8480E bgm.mp3
+R EAA1BAD5 eliminate.mp3
+R 2AAE5B2F excellent.mp3
+R 0392AE77 good.mp3
+R B683C69C great.mp3
+D res/ui
+D res/ui/add_diamond
+P 53B179B0 btn_draw.png
+P 60BC6A54 btn_draw1.png
+P 6CA67F51 btn_share.png
+P D0AC3A44 btn_watch.png
+P A84900DB rect1.png
+P F527ED11 rect2.png
+P A2B7FFA8 rect3.png
+P 77BC4490 title1.png
+D res/ui/comm
+R CDDB40C6 beijing1.png
+R 3A07D64E beijing1@2x.png
+R BDBB164E beijing1@2x750x1555.jpg
+R 7656142A beijing2@2x750x1555.jpg
+R 89A46910 bg.jpg
+R 18EA677B bg2.jpg
+P FAE74576 black_box.png
+P 4CA881C6 box1.png
+P 29CA9631 btn_close.png
+P 69B7A4E3 tipBg.png
+P 2DCE1DF9 vscroll$bar.png
+P 6FE7EA34 vscroll$down.png
+P 0587871F vscroll$up.png
+P 5FD17798 vscroll.png
+D res/ui/game
+P ED08A418 10019.png
+P 98E98550 bg1.png
+P 50214A3A bg2.png
+P 0C99073A box1.png
+P C9C4F2B2 box2.png
+P 9FDAC216 btn1.png
+P 3FE2399C btn2.png
+P 1682A3CA btn22222.png
+P 0F04CCAC btn_close.png
+P 3BE89289 btn_continue.png
+P 6FB348E2 btn_hammer.png
+P C7484355 btn_refresh.png
+P F568D7D4 btn_stick.png
+R B49C9DE9 chongzhi.png
+P 85138CB0 diamond1.png
+P 740DD7F5 diamond2.png
+P 77C8F79A hammer.png
+P EE069E26 img1.png
+P C2CB6172 level.png
+P EFF34379 level_100.png
+P 27E76916 level_bg.png
+R A77EDF02 logo1.png
+P 2ADCE91E my.png
+P A4314FA1 my_script.png
+P 32597599 parade_img1.png
+P 4E514D45 parade_img2.png
+P D2199796 parade_img3.png
+P 30BDBF1E parade_img4.png
+P B12BF285 points.png
+P E7314138 points_script.png
+P 731855EB progress1.png
+P 116F5D05 progress11.png
+P 804E40E4 progress1111_.png
+P F1D5BBFD progress1_.png
+P 4EA03C6D progress2.png
+P F6297754 progress22.png
+P 6FCA85DE progress2_.png
+P 6B63DA87 rect1.png
+P 5494FB98 rect2.png
+P C592D667 stick.png
+D res/ui/game_is_restart
+P A3033A58 btn_continue.png
+P A282C613 btn_restart.png
+P 855C0314 rect1.png
+D res/ui/game_result
+P 15855FBA btn_again.png
+P 8EB5DB03 btn_battle.png
+P D9D31265 btn_next.png
+P 3C1F2DF9 btn_parade.png
+P 4A9E9299 btn_relive.png
+P 4481CF75 btn_score.png
+P 200C8E5C btn_start.png
+R F97DF7E7 halo.png
+P BAFFCE2F img1.png
+P 8C78E31B img2.png
+P 8DDD92B9 img3.png
+P 47EB16FF img4.png
+R 0A2DFA64 rect1.png
+R C0D61CE3 rect2.png
+P 9EDE0E29 title1.png
+D res/ui/icon
+P 9EBA1886 icon1.png
+P DACECF56 star1.png
+P BA2A0124 star2.png
+P 38736A15 star3.png
+P B7D92596 star4.png
+P 646FF0C0 star5.png
+D res/ui/login
+P 03606174 loading.png
+D res/ui/main
+R 87C43D26 bg.jpg
+P 032383AF btn_add.png
+P B344F91F btn_rank.png
+P A8B18DF7 btn_sound1.png
+P F151A1E5 btn_sound2.png
+P BC360CE9 btn_start.png
+P C00810DF btn_welfare.png
+P 08DC1B98 diamond.png
+P F3CAE8AA icon.png
+P AE1B51FF rect1.png
+P 789381FA title.png
+D res/ui/rank
+P 8AB04093 avatar.png
+P 5A550307 btn_close.png
+P 50E41417 line.png
+P 75AEB971 rank1.png
+P A6E7A308 rank2.png
+P C6626614 rank3.png
+P F14308D9 rect1.png
+P FE6E084C title.png

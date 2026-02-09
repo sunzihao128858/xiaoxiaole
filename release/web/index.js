@@ -1,0 +1,1 @@
+window.screenOrientation="portrait",loadLib("libs/min/laya.core.min.js"),loadLib("libs/min/laya.ui.min.js"),window.wx||window.tt,loadLib("js/bundle.js");

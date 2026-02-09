@@ -1,0 +1,18 @@
+/**
+ * 设置LayaNative屏幕方向，可设置以下值
+ * landscape           横屏
+ * portrait            竖屏
+ * sensor_landscape    横屏(双方向)
+ * sensor_portrait     竖屏(双方向)
+ */
+window.screenOrientation = "portrait";
+
+//-----libs-begin-----
+loadLib("libs/laya.core.js")
+loadLib("libs/laya.ui.js")
+if(window.wx || window.tt){
+    // loadLib("libs/runtime.js")
+    //window.Parser = loadLib("libs/dom_parser.js");
+}
+//-----libs-end-------
+loadLib("js/bundle.js");
